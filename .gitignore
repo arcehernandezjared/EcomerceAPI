@@ -1,0 +1,11 @@
+## .NET Build Artifacts
+bin/
+obj/
+
+## User-specific files
+*.user
+*.suo
+.vs/
+
+## Configuration files with secrets
+appsettings.Development.json
